@@ -3,7 +3,7 @@
   
   /* Info Section (Footer Top) */
   .info_section {
-    background: #044964;
+    background: #000000;
     color: #fff;
     padding: 60px 0 40px;
   }
@@ -13,16 +13,14 @@
     margin-bottom: 20px;
   }
   
-  .footer-logo {
+    .footer-logo {
     max-height: 70px;
     width: auto;
     object-fit: contain;
     display: block;
-    /* Fix footer logo visibility by adding white background */
-    background-color:#044964;
+    background-color:#000000;
     padding: 8px 12px;
     border-radius: 8px;
-   
   }
   
   .info_section h6 {
@@ -60,7 +58,7 @@
   }
   
   .info_section ul li a:hover {
-    color: #fe4801;
+    color: #10b981;
     padding-left: 5px;
   }
   
@@ -79,7 +77,7 @@
   }
   
   .info_link-box a:hover {
-    color: #fe4801;
+    color: #10b981;
   }
   
   .info_link-box a img {
@@ -117,7 +115,7 @@
   }
   
   .info_social div:hover {
-    background: #fe4801;
+    background: #10b981;
     transform: translateY(-3px);
   }
   
@@ -138,7 +136,7 @@
   
   /* Footer Bottom Section */
   .footer_section {
-    background: #011d2e;
+    background: #000000;
     padding: 25px 0;
     text-align: center;
   }
@@ -150,7 +148,7 @@
   }
   
   .footer_section a {
-    color: #fe4801;
+    color: #10b981;
     text-decoration: none;
     font-weight: 600;
     margin-left: 5px;
@@ -215,8 +213,7 @@
     
     .footer-logo {
       max-height: 55px;
-      /* Maintain white background on mobile for footer logo */
-      background-color:#154663;
+      background-color:#000000;
       padding: 6px 10px;
       border-radius: 6px;
     }
@@ -287,10 +284,9 @@
       margin-bottom: 25px;
     }
     
-    .footer-logo {
+      .footer-logo {
       max-height: 50px;
-      /* Maintain white background on small mobile for footer logo */
-      background-color: #154663;
+      background-color: #000000;
       padding: 5px 8px;
       border-radius: 5px;
     }
@@ -359,10 +355,9 @@
       margin-bottom: 20px;
     }
     
-    .footer-logo {
+      .footer-logo {
       max-height: 45px;
-      /* Maintain white background on extra small mobile for footer logo */
-      background-color:#154663;
+      background-color:#000000;
       padding: 4px 6px;
       border-radius: 4px;
     }
@@ -397,9 +392,9 @@
     <div class="row">
       <div class="col-md-3">
         <div class="footer-logo-box">
-          <img src="{{ asset('assets/images/1edgeLogoT-06.png') }}" 
-               alt="{{ $footerData['company']['name'] ?? '1Edge' }} Logo" 
-               class="footer-logo">
+          <img src="{{ asset('assets/images/zerocodeLogoT-06.png') }}" 
+            alt="{{ $footerData['company']['name'] ?? 'Zero Code' }} Logo" 
+            class="footer-logo">
         </div>
         <p>
           {{ $footerData['company']['description'] ?? 'Innovative IT solutions for modern businesses' }}
@@ -465,7 +460,7 @@
   <div class="container">
     <p>
       &copy; {{ $footerData['company']['copyright_year'] ?? date('Y') }} All Rights Reserved By
-      <a href="{{ url('/') }}">{{ $footerData['company']['name'] ?? '1Edge Innovation' }}</a>
+      <a href="{{ url('/') }}">{{ $footerData['company']['name'] ?? 'Zero Code' }}</a>
     </p>
   </div>
 </section>

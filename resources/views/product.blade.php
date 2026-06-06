@@ -1,13 +1,13 @@
 @extends('layouts.app')
 
-@section('title', 'Products | 1Edge Innovation')
+@section('title', 'Products | Zero Code')
 @section('body_class', 'sub_page')
 
 @push('styles')
     <style>
         /* ===== PAGE HERO ===== */
         .product_hero {
-            background: linear-gradient(135deg, #044964 0%, #025370 100%);
+            background: linear-gradient(135deg, #000000 0%, #10b981 100%);
             padding: 80px 0 60px;
             text-align: center;
             color: #fff;
@@ -28,7 +28,7 @@
 
         .product_hero .btn-demo {
             display: inline-block;
-            background: #fe4801;
+            background: #10b981;
             color: #fff;
             padding: 13px 36px;
             border-radius: 4px;
@@ -39,7 +39,7 @@
         }
 
         .product_hero .btn-demo:hover {
-            background: #d93d00;
+            background: #0f9b63;
             color: #fff;
         }
 
@@ -52,7 +52,7 @@
         .sec-heading h2 {
             font-size: 2rem;
             font-weight: 700;
-            color: #022f4a;
+            color: #000000;
         }
 
         .sec-heading p {
@@ -65,7 +65,7 @@
             display: block;
             width: 60px;
             height: 3px;
-            background: #fe4801;
+            background: #10b981;
             margin: 12px auto 0;
         }
 
@@ -87,8 +87,8 @@
         }
 
         .module-card:hover {
-            border-color: #fe4801;
-            box-shadow: 0 10px 30px rgba(254, 72, 1, .15);
+            border-color: #10b981;
+            box-shadow: 0 10px 30px rgba(16,185,129,.08);
             transform: translateY(-6px);
         }
 
@@ -106,12 +106,12 @@
         .module-card .mod-icon svg {
             width: 32px;
             height: 32px;
-            stroke: #fe4801;
+            stroke: #10b981;
         }
 
         .module-card h5 {
             font-weight: 700;
-            color: #022f4a;
+            color: #000000;
             margin-bottom: 10px;
         }
 
@@ -125,7 +125,7 @@
             display: inline-flex;
             align-items: center;
             gap: 6px;
-            color: #fe4801;
+            color: #10b981;
             font-size: .88rem;
             font-weight: 700;
             text-decoration: none;
@@ -135,12 +135,12 @@
         .card-arrow-link svg {
             width: 16px;
             height: 16px;
-            stroke: #fe4801;
+            stroke: #10b981;
             transition: transform .2s;
         }
 
         .card-arrow-link:hover {
-            color: #d93d00;
+            color: #0f9b63;
             gap: 10px;
         }
 
@@ -161,7 +161,7 @@
         .step-box .step-num {
             width: 56px;
             height: 56px;
-            background: #fe4801;
+            background: #10b981;
             color: #fff;
             border-radius: 50%;
             font-size: 1.4rem;
@@ -174,7 +174,7 @@
 
         .step-box h5 {
             font-weight: 700;
-            color: #022f4a;
+            color: #000000;
         }
 
         .step-box p {
@@ -200,7 +200,7 @@
         }
 
         .price-card.popular {
-            border-color: #fe4801;
+            border-color: #10b981;
         }
 
         .price-card.popular .badge-popular {
@@ -208,7 +208,7 @@
             top: -14px;
             left: 50%;
             transform: translateX(-50%);
-            background: #fe4801;
+            background: #10b981;
             color: #fff;
             padding: 4px 18px;
             border-radius: 20px;
@@ -230,7 +230,7 @@
         .price-card .price-amount {
             font-size: 2.6rem;
             font-weight: 700;
-            color: #fe4801;
+            color: #10b981;
         }
 
         .price-card .price-amount span {
@@ -255,13 +255,13 @@
 
         .price-card ul li::before {
             content: "✓ ";
-            color: #fe4801;
+            color: #10b981;
             font-weight: 700;
         }
 
         .price-card .btn-plan {
             display: block;
-            background: #022f4a;
+            background: #000000;
             color: #fff;
             padding: 12px;
             border-radius: 5px;
@@ -271,21 +271,21 @@
         }
 
         .price-card.popular .btn-plan {
-            background: #fe4801;
+            background: #10b981;
         }
 
         .price-card .btn-plan:hover {
-            background: #fe4801;
+            background: #10b981;
             color: #fff;
         }
 
         .price-card.popular .btn-plan:hover {
-            background: #d93d00;
+            background: #0f9b63;
         }
 
         /* ===== DEMO CTA ===== */
         .demo_section {
-            background: linear-gradient(135deg, #fe4801 0%, #ff6a35 100%);
+            background: linear-gradient(135deg, #000000 0%, #10b981 100%);
             padding: 70px 0;
             text-align: center;
             color: #fff;
@@ -307,7 +307,7 @@
         .demo_section .btn-white {
             display: inline-block;
             background: #fff;
-            color: #fe4801;
+            color: #10b981;
             padding: 13px 38px;
             border-radius: 4px;
             font-weight: 700;
@@ -329,13 +329,13 @@
         }
 
         .demo_section .btn-white:hover {
-            background: #022f4a;
+            background: #000000;
             color: #fff;
         }
 
         .demo_section .btn-outline-white:hover {
             background: #fff;
-            color: #fe4801;
+            color: #10b981;
         }
 
         /* ===== TESTIMONIALS ===== */
@@ -381,7 +381,7 @@
         }
 
         .stars {
-            color: #fe4801;
+            color: #10b981;
             font-size: 1rem;
             margin-bottom: 12px;
         }

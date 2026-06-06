@@ -1,17 +1,17 @@
 @extends('layouts.app')
 
-@section('title', 'Contact Us | 1Edge Innovation')
+@section('title', 'Contact Us | Zero Code')
 @section('body_class', 'sub_page')
 
 @push('styles')
     <style>
         .hero_area {
-            background: linear-gradient(135deg, #044964 0%, #025370 100%);
+            background: linear-gradient(135deg, #000000 0%, #10b981 100%);
         }
 
         /* Page Banner */
         .page_banner {
-            background: linear-gradient(135deg, #044964 0%, #025370 100%);
+            background: linear-gradient(135deg, #000000 0%, #10b981 100%);
             padding: 80px 0 60px;
             text-align: center;
             color: #fff;
@@ -36,7 +36,7 @@
         }
 
         .page_banner .breadcrumb-item a {
-            color: #fe4801;
+            color: #10b981;
         }
 
         .page_banner .breadcrumb-item.active {
@@ -76,7 +76,7 @@
             left: 0;
             width: 50px;
             height: 3px;
-            background: #fe4801;
+            background: #10b981;
         }
 
         .contact_info_box p {
@@ -104,13 +104,13 @@
         }
 
         .info_item:hover .icon_box {
-            background: #fe4801;
+            background: #10b981;
         }
 
         .info_item .icon_box svg {
             width: 24px;
             height: 24px;
-            stroke: #fe4801;
+            stroke: #10b981;
             fill: none;
             transition: all 0.3s;
         }
@@ -139,7 +139,7 @@
         }
 
         .info_item .details a:hover {
-            color: #fe4801;
+            color: #10b981;
         }
 
         /* Contact Form */
@@ -165,7 +165,7 @@
             left: 0;
             width: 50px;
             height: 3px;
-            background: #fe4801;
+            background: #10b981;
         }
 
         .form-group label {
@@ -185,8 +185,8 @@
         }
 
         .form-control:focus {
-            border-color: #fe4801;
-            box-shadow: 0 0 0 0.2rem rgba(254, 72, 1, 0.15);
+            border-color: #10b981;
+            box-shadow: 0 0 0 0.2rem rgba(16,185,129,0.12);
             color: #022f4a;
         }
 
@@ -196,9 +196,9 @@
         }
 
         .btn_submit {
-            background: #fe4801;
+            background: #10b981;
             color: #fff;
-            border: 2px solid #fe4801;
+            border: 2px solid #10b981;
             font-weight: 700;
             padding: 12px 35px;
             border-radius: 6px;
@@ -207,10 +207,10 @@
         }
 
         .btn_submit:hover {
-            background: #e03d00;
-            border-color: #e03d00;
+            background: #0f9b63;
+            border-color: #0f9b63;
             transform: translateY(-2px);
-            box-shadow: 0 5px 15px rgba(254, 72, 1, 0.2);
+            box-shadow: 0 5px 15px rgba(16,185,129,0.18);
         }
 
         .btn_submit:disabled {

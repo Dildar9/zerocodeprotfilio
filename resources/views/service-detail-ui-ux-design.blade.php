@@ -1,37 +1,37 @@
 @extends('layouts.app')
 
-@section('title', 'UI/UX Design — 1Edge Innovation')
+@section('title', 'UI/UX Design — Zero Code')
 @section('body_class', 'sub_page')
 
 @push('styles')
 <style>
-    .product_hero { background: linear-gradient(135deg, #044964 0%, #025370 100%); padding: 80px 0 60px; text-align: center; color: #fff; }
+    .product_hero { background: linear-gradient(135deg, #000000 0%, #10b981 100%); padding: 80px 0 60px; text-align: center; color: #fff; }
     .product_hero h1 { font-size: 2.8rem; font-weight: 700; margin-bottom: 15px; }
     .product_hero p { font-size: 1.1rem; max-width: 620px; margin: 0 auto 30px; opacity: .88; }
-    .product_hero .btn-demo { display: inline-block; background: #fe4801; color: #fff; padding: 13px 36px; border-radius: 4px; font-weight: 700; text-decoration: none; transition: background .3s; }
-    .product_hero .btn-demo:hover { background: #d93d00; color: #fff; }
+    .product_hero .btn-demo { display: inline-block; background: #10b981; color: #fff; padding: 13px 36px; border-radius: 4px; font-weight: 700; text-decoration: none; transition: background .3s; }
+    .product_hero .btn-demo:hover { background: #0f9b63; color: #fff; }
     .sec-heading { text-align: center; margin-bottom: 50px; }
-    .sec-heading h2 { font-size: 2rem; font-weight: 700; color: #022f4a; }
+    .sec-heading h2 { font-size: 2rem; font-weight: 700; color: #000000; }
     .sec-heading p { color: #555; max-width: 580px; margin: 10px auto 0; }
-    .sec-heading span.line { display: block; width: 60px; height: 3px; background: #fe4801; margin: 12px auto 0; }
+    .sec-heading span.line { display: block; width: 60px; height: 3px; background: #10b981; margin: 12px auto 0; }
     .features_section { padding: 75px 0; background: #f8f9fa; }
     .feature-card { background: #fff; border-radius: 10px; padding: 30px 25px; text-align: center; margin-bottom: 30px; border: 1px solid #e8e8e8; transition: all .3s; height: 100%; }
-    .feature-card:hover { border-color: #fe4801; box-shadow: 0 10px 30px rgba(254,72,1,.15); transform: translateY(-6px); }
+    .feature-card:hover { border-color: #10b981; box-shadow: 0 10px 30px rgba(16,185,129,.08); transform: translateY(-6px); }
     .feature-card .feat-icon { width: 65px; height: 65px; background: #fff3ee; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 18px; }
-    .feature-card .feat-icon svg { width: 30px; height: 30px; stroke: #fe4801; }
-    .feature-card h5 { font-weight: 700; color: #022f4a; margin-bottom: 8px; }
+    .feature-card .feat-icon svg { width: 30px; height: 30px; stroke: #10b981; }
+    .feature-card h5 { font-weight: 700; color: #000000; margin-bottom: 8px; }
     .feature-card p { color: #666; font-size: .93rem; margin: 0; }
     .overview_section { padding: 75px 0; }
     .overview_section h2 { font-size: 2rem; font-weight: 700; color: #022f4a; margin-bottom: 15px; }
     .overview_section p { color: #555; margin-bottom: 20px; }
     .overview_section ul { list-style: none; padding: 0; }
     .overview_section ul li { padding: 6px 0; color: #555; font-size: .95rem; }
-    .overview_section ul li::before { content: "✓ "; color: #fe4801; font-weight: 700; }
-    .cta_section { background: linear-gradient(135deg, #fe4801 0%, #ff6a35 100%); padding: 70px 0; text-align: center; color: #fff; }
+    .overview_section ul li::before { content: "✓ "; color: #10b981; font-weight: 700; }
+    .cta_section { background: linear-gradient(135deg, #000000 0%, #10b981 100%); padding: 70px 0; text-align: center; color: #fff; }
     .cta_section h2 { font-size: 2rem; font-weight: 700; margin-bottom: 15px; }
     .cta_section p { font-size: 1.05rem; max-width: 560px; margin: 0 auto 30px; opacity: .92; }
-    .cta_section .btn-white { display: inline-block; background: #fff; color: #fe4801; padding: 13px 38px; border-radius: 4px; font-weight: 700; text-decoration: none; margin: 0 8px 10px; transition: all .3s; }
-    .cta_section .btn-white:hover { background: #022f4a; color: #fff; }
+    .cta_section .btn-white { display: inline-block; background: #fff; color: #10b981; padding: 13px 38px; border-radius: 4px; font-weight: 700; text-decoration: none; margin: 0 8px 10px; transition: all .3s; }
+    .cta_section .btn-white:hover { background: #000000; color: #fff; }
     .back-link { display: inline-flex; align-items: center; gap: 6px; color: rgba(255,255,255,.8); text-decoration: none; font-size: .9rem; margin-bottom: 20px; }
     .back-link:hover { color: #fff; }
 </style>

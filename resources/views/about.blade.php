@@ -1,29 +1,37 @@
 @extends('layouts.app')
 
-@section('title', 'About Us | 1Edge Innovation')
+@section('title', 'About Us | Zero Code')
 @section('body_class', 'sub_page')
 
 @push('styles')
 <style>
-  .hero_area { background: linear-gradient(135deg, #044964 0%, #025370 100%); }
+  .hero_area { background: linear-gradient(135deg, #000000 0%, #10b981 100%); }
   /* Page Banner */
-  .page_banner { background: linear-gradient(135deg, #044964 0%, #025370 100%); padding: 60px 0 40px; text-align: center; color: #fff; }
+  .page_banner { background: linear-gradient(135deg, #000000 0%, #10b981 100%); padding: 60px 0 40px; text-align: center; color: #fff; }
   .page_banner h1 { font-size: 2.5rem; font-weight: 700; margin-bottom: 10px; }
   .page_banner p { font-size: 1rem; opacity: 0.85; }
   .page_banner .breadcrumb { background: transparent; justify-content: center; padding: 0; margin-top: 10px; }
-  .page_banner .breadcrumb-item a { color: #fe4801; }
+  .page_banner .breadcrumb-item a { color: #10b981; }
+    .page_banner .breadcrumb-item a { color: #10b981; }
+    .page_banner .breadcrumb-item.active { color: #ccc; }
+    .page_banner .breadcrumb-item + .breadcrumb-item::before { color: #aaa; }
   .page_banner .breadcrumb-item.active { color: #ccc; }
   .page_banner .breadcrumb-item + .breadcrumb-item::before { color: #aaa; }
   /* About Intro */
   .about_intro { padding: 70px 0; }
   .about_intro .heading_container { text-align: center; margin-bottom: 50px; }
   .about_intro .heading_container h2 { font-size: 2rem; font-weight: 700; color: #022f4a; margin-bottom: 15px; }
-  .about_intro .heading_container h2 span { color: #fe4801; }
+  .about_intro .heading_container h2 span { color: #10b981; }
+    .about_intro .heading_container h2 span { color: #10b981; }
+    .about_intro .detail-box h2 span { color: #10b981; }
+    .about_intro .detail-box a { display: inline-block; background: #10b981; color: #fff; padding: 10px 28px; border-radius: 4px; text-decoration: none; font-weight: 600; transition: background 0.3s; }
   .about_intro .detail-box { text-align: center; }
   .about_intro .detail-box h2 { font-size: 2rem; font-weight: 700; color: #022f4a; margin-bottom: 15px; }
-  .about_intro .detail-box h2 span { color: #fe4801; }
+  .about_intro .detail-box h2 span { color: #10b981; }
+    .about_intro .detail-box h2 span { color: #10b981; }
+    .about_intro .detail-box a:hover { background: #000000; }
   .about_intro .detail-box p { color: #555; line-height: 1.8; margin-bottom: 15px; }
-  .about_intro .detail-box a { display: inline-block; background: #fe4801; color: #fff; padding: 10px 28px; border-radius: 4px; text-decoration: none; font-weight: 600; transition: background 0.3s; }
+  .about_intro .detail-box a { display: inline-block; background: #10b981; color: #fff; padding: 10px 28px; border-radius: 4px; text-decoration: none; font-weight: 600; transition: background 0.3s; }
   .about_intro .detail-box a:hover { background: #022f4a; }
   .about_intro .img-box { text-align: center; }
   .about_intro .img-grid img { width: 100%; border-radius: 8px; object-fit: cover; height: 200px; margin-bottom: 15px; }
@@ -41,27 +49,32 @@
   .mission_section { background: #f8f9fa; padding: 70px 0; }
   .mission_section .heading_container { text-align: center; margin-bottom: 40px; }
   .mission_section .heading_container h2 { font-size: 2rem; font-weight: 700; color: #022f4a; }
-  .mission_section .heading_container h2 span { color: #fe4801; }
+  .mission_section .heading_container h2 span { color: #10b981; }
+    .mission_section .heading_container h2 span { color: #10b981; }
+    .mission_section .card .icon { width: 70px; height: 70px; border-radius: 50%; background: #10b981; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; }
   .mission_section .card { border: none; border-radius: 10px; padding: 35px 25px; text-align: center; height: 100%; box-shadow: 0 4px 20px rgba(0,0,0,0.07); transition: transform 0.3s; }
   .mission_section .card:hover { transform: translateY(-6px); }
-  .mission_section .card .icon { width: 70px; height: 70px; border-radius: 50%; background: #fe4801; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; }
+  .mission_section .card .icon { width: 70px; height: 70px; border-radius: 50%; background: #10b981; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; }
   .mission_section .card .icon svg { width: 32px; height: 32px; stroke: #fff; fill: none; }
   .mission_section .card h4 { font-weight: 700; color: #022f4a; margin-bottom: 12px; }
   .mission_section .card p { color: #666; line-height: 1.7; }
   /* Stats */
   .stats_section { background: #022f4a; padding: 60px 0; }
   .stats_section .stat-box { text-align: center; padding: 20px; }
-  .stats_section .stat-box h3 { font-size: 2.8rem; font-weight: 700; color: #fe4801; margin-bottom: 5px; }
+  .stats_section .stat-box h3 { font-size: 2.8rem; font-weight: 700; color: #10b981; margin-bottom: 5px; }
+    .stats_section .stat-box h3 { font-size: 2.8rem; font-weight: 700; color: #10b981; margin-bottom: 5px; }
   .stats_section .stat-box p { color: #cde; font-weight: 600; margin: 0; font-size: 0.95rem; }
   
   /* Why Choose Us */
   .why_section .detail-box h2 { font-size: 2rem; font-weight: 700; color: #022f4a; }
-  .why_section .detail-box h2 span { color: #fe4801; }
+  .why_section .detail-box h2 span { color: #10b981; }
+    .why_section .detail-box h2 span { color: #10b981; }
+    .why_section .detail-box ul li::before { content: "✔"; position: absolute; left: 0; color: #10b981; font-weight: bold; }
   .why_section .detail-box p { color: #555; line-height: 1.8; }
   .why_section .detail-box ul { padding-left: 0; list-style: none; margin-top: 15px; }
   .why_section .detail-box ul li { padding: 6px 0 6px 28px; position: relative; color: #444; }
-  .why_section .detail-box ul li::before { content: "✔"; position: absolute; left: 0; color: #fe4801; font-weight: bold; }
-  .why_section .detail-box a { display: inline-block; background: #fe4801; color: #fff; padding: 10px 28px; border-radius: 4px; text-decoration: none; font-weight: 600; margin-top: 15px; transition: background 0.3s; }
+  .why_section .detail-box ul li::before { content: "✔"; position: absolute; left: 0; color: #10b981; font-weight: bold; }
+  .why_section .detail-box a { display: inline-block; background: #10b981; color: #fff; padding: 10px 28px; border-radius: 4px; text-decoration: none; font-weight: 600; margin-top: 15px; transition: background 0.3s; }
   .why_section .detail-box a:hover { background: #022f4a; }
   .why_section .img-box { position: relative; overflow: hidden; border-radius: 8px; margin-bottom: 15px; }
   .why_section .img-box img:first-child { width: 100%; height: 180px; object-fit: cover; border-radius: 8px; }
@@ -71,25 +84,30 @@
   .team_section { padding: 70px 0; background: #fff; }
   .team_section .heading_container { text-align: center; margin-bottom: 40px; }
   .team_section .heading_container h2 { font-size: 2rem; font-weight: 700; color: #022f4a; }
-  .team_section .heading_container h2 span { color: #fe4801; }
+  .team_section .heading_container h2 span { color: #10b981; }
+    .team_section .heading_container h2 span { color: #10b981; }
+    .team_section .team-card .avatar-wrapper img { width: 100px; height: 100px; border-radius: 50%; object-fit: cover; border: 4px solid #10b981; display: block; }
   .team_section .heading_container p { color: #666; margin-top: 10px; }
   .team_section .team-card { text-align: center; padding: 30px 20px; border-radius: 12px; box-shadow: 0 4px 25px rgba(0,0,0,0.09); margin-bottom: 30px; transition: transform 0.3s, box-shadow 0.3s; background: #fff; height: calc(100% - 30px); display: flex; flex-direction: column; align-items: center; }
   .team_section .team-card:hover { transform: translateY(-6px); box-shadow: 0 10px 35px rgba(0,0,0,0.13); }
   .team_section .team-card .avatar-wrapper { position: relative; margin-bottom: 18px; }
-  .team_section .team-card .avatar-wrapper img { width: 100px; height: 100px; border-radius: 50%; object-fit: cover; border: 4px solid #fe4801; display: block; }
-  .team_section .team-card .avatar-wrapper::after { content: ''; position: absolute; inset: -5px; border-radius: 50%; border: 2px dashed rgba(254,72,1,0.3); }
+  .team_section .team-card .avatar-wrapper img { width: 100px; height: 100px; border-radius: 50%; object-fit: cover; border: 4px solid #10b981; display: block; }
+  .team_section .team-card .avatar-wrapper::after { content: ''; position: absolute; inset: -5px; border-radius: 50%; border: 2px dashed rgba(16,185,129,0.15); }
   .team_section .team-card h5 { font-weight: 700; color: #022f4a; margin-bottom: 4px; font-size: 1.05rem; }
-  .team_section .team-card .role-badge { display: inline-block; background: rgba(254,72,1,0.1); color: #fe4801; font-size: 0.8rem; font-weight: 600; padding: 3px 12px; border-radius: 20px; margin-bottom: 14px; }
+  .team_section .team-card .role-badge { display: inline-block; background: rgba(16,185,129,0.08); color: #10b981; font-size: 0.8rem; font-weight: 600; padding: 3px 12px; border-radius: 20px; margin-bottom: 14px; }
+    .team_section .team-card .role-badge { display: inline-block; background: rgba(16,185,129,0.08); color: #10b981; font-size: 0.8rem; font-weight: 600; padding: 3px 12px; border-radius: 20px; margin-bottom: 14px; }
   .team_section .team-card .team-social { display: flex; gap: 8px; justify-content: center; margin-top: auto; }
   .team_section .team-card .team-social a { width: 32px; height: 32px; border-radius: 50%; background: #f0f4f8; color: #022f4a; display: flex; align-items: center; justify-content: center; transition: background 0.3s, color 0.3s; text-decoration: none; font-size: 0.78rem; }
-  .team_section .team-card .team-social a:hover { background: #fe4801; color: #fff; }
+  .team_section .team-card .team-social a:hover { background: #10b981; color: #fff; }
   /* Values Section */
   .values_section { background: #f8f9fa; padding: 70px 0; }
   .values_section .heading_container { text-align: center; margin-bottom: 40px; }
   .values_section .heading_container h2 { font-size: 2rem; font-weight: 700; color: #022f4a; }
-  .values_section .heading_container h2 span { color: #fe4801; }
+  .values_section .heading_container h2 span { color: #10b981; }
+    .values_section .heading_container h2 span { color: #10b981; }
+    .values_section .value-box .v-icon { min-width: 50px; height: 50px; background: #10b981; border-radius: 8px; display: flex; align-items: center; justify-content: center; }
   .values_section .value-box { display: flex; align-items: flex-start; gap: 18px; padding: 20px; background: #fff; border-radius: 8px; box-shadow: 0 3px 15px rgba(0,0,0,0.06); margin-bottom: 20px; }
-  .values_section .value-box .v-icon { min-width: 50px; height: 50px; background: #fe4801; border-radius: 8px; display: flex; align-items: center; justify-content: center; }
+  .values_section .value-box .v-icon { min-width: 50px; height: 50px; background: #10b981; border-radius: 8px; display: flex; align-items: center; justify-content: center; }
   .values_section .value-box .v-icon svg { width: 24px; height: 24px; stroke: #fff; fill: none; }
   .values_section .value-box h5 { font-weight: 700; color: #022f4a; margin-bottom: 5px; }
   .values_section .value-box p { color: #666; font-size: 0.9rem; margin: 0; }
@@ -250,7 +268,7 @@
 <!-- page banner -->
 <section class="page_banner">
   <div class="container">
-    <h1>About <span style="color:#fe4801;">1Edge Innovation </span></h1>
+    <h1>About <span style="color:#10b981;">Zero Code</span></h1>
     <p>Empowering students, teachers, and parents through smart education technology</p>
     <nav aria-label="breadcrumb">
       <ol class="breadcrumb">
@@ -273,7 +291,7 @@
         <div class="detail-box">
           <h2>Transforming Education Through <span>Innovation</span></h2>
           <p>
-            <strong>1Edge Innovation</strong> is a pioneering technology company specializing in comprehensive school management solutions. 
+            <strong>Zero Code</strong> is a pioneering technology company specializing in comprehensive school management solutions. 
             Founded with a vision to revolutionize educational administration, we bridge the gap between traditional education 
             systems and cutting-edge technology to create seamless, efficient, and impactful learning environments.
           </p>
@@ -311,7 +329,7 @@
       </div>
       <div class="col-md-6">
         <div class="img-box">
-          <img src="{{ asset('assets/images/about_01.jfif') }}" alt="1Edge School Management System" style="width: 100%; border-radius: 10px; box-shadow: 0 8px 30px rgba(0,0,0,0.12);">
+          <img src="{{ asset('assets/images/about_01.jfif') }}" alt="Zero Code School Management System" style="width: 100%; border-radius: 10px; box-shadow: 0 8px 30px rgba(0,0,0,0.12);">
         </div>
       </div>
     </div>

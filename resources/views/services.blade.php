@@ -1,12 +1,12 @@
 @extends('layouts.app')
 
-@section('title', 'Services — 1Edge Innovation')
+@section('title', 'Services — Zero Code')
 @section('body_class', 'sub_page')
 
 @push('styles')
     <style>
         .hero_area {
-            background: linear-gradient(135deg, #044964 0%, #025370 100%);
+            background: linear-gradient(135deg, #000000 0%, #10b981 100%);
         }
 
         /* Page Banner */
@@ -48,8 +48,8 @@
         }
 
         .service-card:hover {
-            border-color: #fe4801;
-            box-shadow: 0 10px 30px rgba(254, 72, 1, 0.12);
+            border-color: #10b981;
+            box-shadow: 0 10px 30px rgba(16, 185, 129, 0.08);
             transform: translateY(-6px);
         }
 
@@ -68,12 +68,12 @@
         .service-card .icon-wrap svg {
             width: 34px;
             height: 34px;
-            stroke: #fe4801;
+            stroke: #10b981;
         }
 
         .service-card h5 {
             font-weight: 700;
-            color: #022f4a;
+            color: #000000;
             margin-bottom: 12px;
             font-size: 1.1rem;
         }
@@ -88,7 +88,7 @@
         .service-card .read-more {
             display: inline-block;
             margin-top: 15px;
-            color: #fe4801;
+            color: #10b981;
             font-weight: 600;
             font-size: 0.9rem;
             text-decoration: none;
@@ -97,7 +97,7 @@
         }
 
         .service-card .read-more:hover {
-            border-color: #fe4801;
+            border-color: #10b981;
         }
 
         /* How It Works */
@@ -113,7 +113,7 @@
         .step-box .step-num {
             width: 55px;
             height: 55px;
-            background: #fe4801;
+            background: #10b981;
             color: #fff;
             border-radius: 50%;
             font-size: 1.4rem;
@@ -137,7 +137,7 @@
 
         /* CTA */
         .cta_section {
-            background: linear-gradient(135deg, #fe4801 0%, #ff7043 100%);
+            background: linear-gradient(135deg, #000000 0%, #10b981 100%);
             padding: 60px 0;
             text-align: center;
             color: #fff;
@@ -157,7 +157,7 @@
 
         .cta_section .btn-cta {
             background: #fff;
-            color: #fe4801;
+            color: #10b981;
             font-weight: 700;
             padding: 12px 35px;
             border-radius: 30px;
@@ -168,7 +168,7 @@
         }
 
         .cta_section .btn-cta:hover {
-            background: #022f4a;
+            background: #000000;
             color: #fff;
         }
 

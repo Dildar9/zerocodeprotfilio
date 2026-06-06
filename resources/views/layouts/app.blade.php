@@ -8,11 +8,11 @@
   <!-- Mobile Metas - CRITICAL FOR RESPONSIVE DESIGN -->
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no, maximum-scale=5, user-scalable=yes" />
   <!-- Site Metas -->
-  <meta name="keywords" content="school, education, management, 1edge" />
-  <meta name="description" content="1Edge School System - Smart Education Management" />
-  <meta name="author" content="1Edge" />
+  <meta name="keywords" content="school, education, management, zero code" />
+  <meta name="description" content="Zero Code - Smart Education & Business Solutions" />
+  <meta name="author" content="Zero Code" />
 
-  <title>@yield('title', '1Edge Innovation')</title>
+  <title>@yield('title', 'Zero Code')</title>
 
   <!-- bootstrap core css -->
   <link rel="stylesheet" type="text/css" href="{{asset('assets/css/bootstrap.css')}}" />

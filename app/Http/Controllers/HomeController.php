@@ -30,8 +30,8 @@ class HomeController extends Controller
     {
         return [
             'company' => [
-                'name' => '1Edge Technologies',
-                'logo' => 'assets/images/1edgeLogo-06.png',
+                'name' => 'Zero Code',
+                'logo' => 'assets/images/zerocodeLogo-06.png',
                 'description' => 'Innovative IT solutions for modern businesses',
                 'copyright_year' => date('Y'),
             ],
@@ -217,7 +217,7 @@ class HomeController extends Controller
             // Send email notification
             Mail::to('shah@1edge.online')->send(new ContactFormMail($validated));
 
-            return redirect()->route('contact')->with('success', 'Thank you for contacting 1Edge! Our representative will call you shortly.');
+            return redirect()->route('contact')->with('success', 'Thank you for contacting Zero Code! Our representative will call you shortly.');
         } catch (\Exception $e) {
             \Log::error('Contact form error: ' . $e->getMessage());
             return redirect()->route('contact')->with('error', 'Something went wrong. Please try again later.');

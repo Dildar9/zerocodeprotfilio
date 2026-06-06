@@ -1,12 +1,12 @@
 @extends('layouts.app')
 
-@section('title', 'Home - 1Edge Innovation')
+@section('title', 'Home - Zero Code')
 
 @push('styles')
     <style>
-        /* ---- 1Edge School overrides ---- */
+        /* ---- Zero Code overrides ---- */
         .hero_area {
-            background: linear-gradient(135deg, #044964 0%, #025370 100%);
+            background: linear-gradient(135deg, #000000 0%, #10b981 100%);
         }
 
         /* Hero/Slider Section */
@@ -95,16 +95,16 @@
         }
 
         .slider_section .btn-primary {
-            background: #fe4801;
+            background: #10b981;
             color: #fff;
-            border: 2px solid #fe4801;
+            border: 2px solid #10b981;
         }
 
         .slider_section .btn-primary:hover {
-            background: #e03d00;
-            border-color: #e03d00;
+            background: #0f9b63;
+            border-color: #0f9b63;
             transform: translateY(-2px);
-            box-shadow: 0 5px 15px rgba(254, 72, 1, 0.3);
+            box-shadow: 0 5px 15px rgba(16, 185, 129, 0.2);
         }
 
         .slider_section .btn-outline-primary {
@@ -114,8 +114,11 @@
         }
 
         .slider_section .btn-outline-primary:hover {
-            background: #fff;
-            color: #022f4a;
+            background: #10b981;
+            color: #ffffff;
+            border-color: #10b981;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(16,185,129,0.12);
         }
 
         /* Image Box Styling - Larger and Responsive */
@@ -295,12 +298,12 @@
         .school_stats .stat-box h3 {
             font-size: 2.8rem;
             font-weight: bold;
-            color: #fe4801;
+            color: #10b981;
             margin-bottom: 10px;
         }
 
         .school_stats .stat-box p {
-            color: #0c2f44ff;
+            color: #0b6fb6;
             font-weight: 600;
             margin: 0;
             font-size: 1rem;
@@ -364,7 +367,7 @@
         .programs_section .sec-title h2 {
             font-size: 2rem;
             font-weight: 700;
-            color: #022f4a;
+            color: #000000;
         }
 
         .programs_section .sec-title p {
@@ -386,8 +389,8 @@
         }
 
         .programs_section .program-card:hover {
-            border-color: #fe4801;
-            box-shadow: 0 10px 30px rgba(254, 72, 1, 0.12);
+            border-color: #10b981;
+            box-shadow: 0 10px 30px rgba(16, 185, 129, 0.08);
             transform: translateY(-6px);
         }
 
@@ -406,12 +409,12 @@
         .programs_section .program-card .icon svg {
             width: 32px;
             height: 32px;
-            stroke: #fe4801;
+            stroke: #10b981;
         }
 
         .programs_section .program-card h5 {
             font-weight: 700;
-            color: #022f4a;
+            color: #000000;
             font-size: 1.1rem;
             margin-bottom: 12px;
         }
@@ -428,7 +431,7 @@
             display: inline-flex;
             align-items: center;
             gap: 6px;
-            color: #fe4801;
+            color: #10b981;
             font-weight: 600;
             font-size: 0.9rem;
             text-decoration: none;
@@ -438,7 +441,7 @@
 
         .card-arrow-link:hover {
             gap: 10px;
-            color: #c93900;
+            color: #0f9b63;
         }
 
         .card-arrow-link svg {
@@ -491,6 +494,9 @@
         /* Feature Section Responsive */
         .feature_section {
             padding: 60px 0;
+            background: linear-gradient(135deg, #000000 0%, #10b981 100%);
+            color: #ffffff;
+            text-align: center;
         }
 
         .feature_section .box {
@@ -510,13 +516,13 @@
 
         .feature_section .box .detail-box h5 {
             font-weight: 700;
-            color: #f3f6f8ff;
+            color: #ffffff;
             margin-bottom: 10px;
             font-size: 1.2rem;
         }
 
         .feature_section .box .detail-box p {
-            color: #f8f9fa;
+            color: rgba(255,255,255,0.92);
             font-size: 0.95rem;
         }
 
@@ -577,7 +583,7 @@
                     <!-- Left Side Content -->
                     <div class="col-lg-6">
                         <div class="detail-box">
-                            <h1>Transform Your Business with 1Edge Technologies</h1>
+                            <h1>Transform Your Business with Zero Code</h1>
                             <p>We deliver innovative IT solutions and cutting-edge products that empower businesses to
                                 thrive in the digital age.</p>
                             <div>
@@ -590,7 +596,7 @@
                     <!-- Right Side Image -->
                     <div class="col-lg-6">
                         <div class="img-box">
-                            <img src="{{ asset('assets/images/working_01.jpg') }}" alt="1Edge Technologies"
+                            <img src="{{ asset('assets/images/working_01.jpg') }}" alt="Zero Code"
                                 class="img-fluid">
                         </div>
                     </div>
@@ -609,7 +615,7 @@
                     <div class="text-center"
                         style="background: #fff; padding: 50px 40px; border-radius: 10px; box-shadow: 0 5px 20px rgba(0,0,0,0.1);">
                         <h2 style="font-size: 2rem; font-weight: 700; color: #022f4a; margin-bottom: 15px;">Why Choose
-                            1Edge?</h2>
+                            Zero Code?</h2>
                         <p style="font-size: 1.1rem; color: #666; margin: 0;">We combine innovation with reliability</p>
                     </div>
                 </div>

@@ -13,14 +13,14 @@
       margin-left: 80px;
       transition: all 0.3s ease;
       /* Fix logo visibility by adding white background with padding and border radius */
-      background-color: #022f4a;
+      background-color: #000000;
       padding: 8px 12px;
       border-radius: 8px;
       
   }
 
   .custom_nav-container { 
-      background-color: #022f4a;
+      background-color: #000000;
       padding: 10px 0;
   }
 .header_section {
@@ -49,15 +49,15 @@
       border-radius: 4px;
   }
 
-  .custom_nav-container .nav-link:hover {
-      color: #fe4801;
-      background: rgba(254, 72, 1, 0.1);
-  }
+    .custom_nav-container .nav-link:hover {
+      color: #10b981;
+      background: rgba(16, 185, 129, 0.08);
+    }
 
-  .custom_nav-container .nav-item.active .nav-link {
-      color: #fe4801;
+    .custom_nav-container .nav-item.active .nav-link {
+      color: #10b981;
       font-weight: 600;
-  }
+    }
 
   /* Tablet responsive */
   @media (max-width: 991px) {
@@ -65,13 +65,13 @@
           margin-left: 40px;
           max-height: 50px;
           /* Maintain white background on tablets */
-          background-color: #022f4a;
+          background-color: #000000;
           padding: 6px 10px;
           border-radius: 6px;
       }
 
       .custom_nav-container .navbar-collapse {
-          background: #022f4a;
+          background: #000000;
           padding: 15px;
           margin-top: 10px;
           border-radius: 8px;
@@ -89,7 +89,7 @@
           max-height: 45px;
           margin-left: 15px;
           /* Maintain white background on mobile */
-          background-color: #022f4a;
+          background-color: #000000;
           padding: 5px 8px;
           border-radius: 5px;
       }
@@ -109,7 +109,7 @@
           max-height: 40px;
           margin-left: 10px;
           /* Maintain white background on extra small mobile */
-          background-color: #022f4a;
+          background-color: #000000;
           padding: 4px 6px;
           border-radius: 4px;
       }
@@ -121,8 +121,8 @@
   <div class="container-fluid">
     <nav class="navbar navbar-expand-lg custom_nav-container">
       <a class="navbar-brand" href="{{ url('/') }}">
-          <img src="{{ asset('assets/images/1edgeLogoT-06.png') }}" 
-              alt="1Edge Logo" 
+            <img src="{{ asset('assets/images/zerocodeLogoT-06.png') }}" 
+              alt="Zero Code Logo" 
               class="site-logo">
       </a>
       <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
